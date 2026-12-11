@@ -1,5 +1,7 @@
 # MARCA SEGURA — protótipo visual
 
+**▶ Demo online: https://dudubarcella-wk-spc.github.io/marca-segura/**
+
 **Identificação e proteção do rebanho.**
 Protótipo navegável de interface (front-end estático, sem backend) para cadastro e consulta de marcas de gado, com identificação por fotografia, alertas de roubo/furto e acesso diferenciado por perfil.
 
