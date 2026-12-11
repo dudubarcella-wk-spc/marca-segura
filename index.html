@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MARCA SEGURA — Identificação e proteção do rebanho</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <aside class="sidebar">
+    <div class="brandlock">
+      <span class="brandlock__mark">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M24 4 42 10v12c0 11-7.6 18.7-18 22C13.6 40.7 6 33 6 22V10L24 4Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+          <path d="M16 31V19l8 6.4 8-6.4v12" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14 35h20" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brandlock__text">
+        <strong>MARCA SEGURA</strong>
+        <span>Seu gado identificado</span>
+      </span>
+    </div>
+
+    <p class="sidebar__lede">Identificação e proteção do rebanho. Protótipo navegável para apresentação a parceiros, produtores e autoridades.</p>
+
+    <div class="rolepick">
+      <p class="rolepick__label">Perfil de acesso</p>
+      <div class="rolepick__grid" id="rolepick"></div>
+    </div>
+
+    <div class="nav">
+      <p class="nav__label">Telas do aplicativo</p>
+      <nav class="navlist" id="navlist"></nav>
+    </div>
+
+    <div class="sidebar__foot">
+      <span class="pulse-dot"></span>
+      <span>Protótipo ilustrativo · dados fictícios</span>
+    </div>
+  </aside>
+
+  <main class="stage">
+    <div class="stage__glow" aria-hidden="true"></div>
+
+    <div class="device-wrap">
+      <div class="device">
+        <div class="device__island" aria-hidden="true"></div>
+        <div class="device__screen" id="devscreen">
+          <div class="sb" id="statusbar">
+            <span class="sb__time">9:41</span>
+            <span class="sb__icons">
+              <svg viewBox="0 0 18 12" aria-hidden="true"><rect x="0" y="7" width="3" height="5" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2.5" width="3" height="9.5" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+              <svg viewBox="0 0 16 12" aria-hidden="true"><path d="M8 10.6 1 4.2A10.4 10.4 0 0 1 15 4.2Z"/></svg>
+              <svg viewBox="0 0 26 12" aria-hidden="true"><rect x="0.5" y="0.5" width="21" height="11" rx="3.2" fill="none" stroke="currentColor" opacity=".45"/><rect x="2.5" y="2.5" width="16" height="7" rx="1.8"/><path d="M23.5 4.2v3.6a2.2 2.2 0 0 0 0-3.6Z"/></svg>
+            </span>
+          </div>
+          <div class="screen" id="screen" aria-live="polite"></div>
+          <div id="tabbar"></div>
+          <div class="homebar" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+
+    <p class="stage__caption">Navegue pelo menu ao lado ou use o próprio aplicativo.</p>
+  </main>
+
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/views.js"></script>
+<script src="assets/js/views2.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
